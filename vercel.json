@@ -1,0 +1,16 @@
+{
+  "version": 2,
+
+  "installCommand": "pnpm install --frozen-lockfile",
+
+  "buildCommand": "BASE_PATH=/ PORT=5173 pnpm --filter @workspace/consultoria-financeira run build",
+
+  "outputDirectory": "artifacts/consultoria-financeira/dist/public",
+
+  "framework": null,
+
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api/index" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}

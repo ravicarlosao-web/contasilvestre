@@ -1,0 +1,15 @@
+# Replit-specific directories — not needed on Vercel
+.agents/
+.local/
+.cache/
+.replitignore
+
+# Design/canvas sandbox — not a deployable artifact
+artifacts/mockup-sandbox/
+
+# Build outputs (Vercel builds them fresh)
+artifacts/consultoria-financeira/dist/
+artifacts/api-server/dist/
+
+# Attached assets (source images — large, only needed at dev time)
+attached_assets/

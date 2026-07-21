@@ -11,6 +11,27 @@ A financial consulting website (React/Vite) with an Express 5 API backend and Po
 - `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
 - Required env: `DATABASE_URL` — Postgres connection string
 
+## Vercel Deployment
+
+**Files:**
+- `vercel.json` — root Vercel config (build command, output dir, rewrites)
+- `api/index.ts` — serverless function that wraps the Express app for Vercel
+- `.vercelignore` — excludes Replit-specific and unnecessary files
+
+**Deploy steps:**
+1. Push the repo to GitHub (or connect directly on vercel.com)
+2. Import the project on [vercel.com/new](https://vercel.com/new)
+3. Vercel auto-detects `vercel.json` — no extra settings needed in the dashboard
+4. Set environment variables in the Vercel dashboard → Settings → Environment Variables:
+   - `DATABASE_URL` — Postgres connection string (required for the API + DB)
+5. Click **Deploy**
+
+**How it works:**
+- Frontend (`artifacts/consultoria-financeira`) builds with Vite and is served as a static site
+- API (`artifacts/api-server`) runs as a Vercel serverless function at `/api/*`
+- SPA routing works via the `/index.html` rewrite fallback in `vercel.json`
+- `BASE_PATH=/` and `PORT=5173` are injected inline in the build command (required by vite.config.ts)
+
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
