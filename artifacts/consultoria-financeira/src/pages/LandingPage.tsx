@@ -197,12 +197,6 @@ export default function LandingPage() {
                 alt="Bráulia Silvestre — Conta Silvestre"
                 className="w-full h-full object-cover rounded-2xl shadow-xl"
               />
-              {/* Carousel Dots */}
-              <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2">
-                <div className="w-2 h-2 rounded-full bg-white"></div>
-                <div className="w-2 h-2 rounded-full bg-white/40"></div>
-                <div className="w-2 h-2 rounded-full bg-white/40"></div>
-              </div>
             </motion.div>
           </div>
         </div>
