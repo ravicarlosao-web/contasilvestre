@@ -162,7 +162,7 @@ export default function LandingPage() {
 
               {/* Subtext */}
               <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-                Orientação especializada em planeamento financeiro, gestão de património e optimização de negócios.
+                Orientação especializada em planeamento financeiro, gestão de património e optimização de negócios — ao serviço de empresas e empreendedores em Angola e Portugal.
               </p>
 
               {/* CTA Buttons */}
@@ -281,7 +281,7 @@ export default function LandingPage() {
               transition={{ delay: 0.2 }}
               className="text-lg text-muted-foreground leading-relaxed"
             >
-              Do planeamento estratégico ao crescimento sustentável, as nossas soluções personalizadas ajudam empresas e indivíduos a alcançar clareza, segurança e sucesso a longo prazo.
+              Do planeamento estratégico ao crescimento sustentável, as nossas soluções personalizadas ajudam empresas e empreendedores em Angola e Portugal a alcançar clareza, segurança e sucesso a longo prazo.
             </motion.p>
           </div>
         </div>
@@ -491,19 +491,19 @@ export default function LandingPage() {
             >
               {[
                 {
-                  value: '$1B+',
-                  label: 'Activos Geridos',
-                  description: 'Orientar clientes com estratégias confiáveis de gestão de património e portfólio.'
+                  value: 'Angola & Portugal',
+                  label: 'Mercados de Actuação',
+                  description: 'Presença nos dois principais mercados lusófonos, com conhecimento profundo das realidades locais.'
                 },
                 {
-                  value: '300+',
-                  label: 'Transacções Bem-sucedidas',
-                  description: 'Impulsionando fusões, aquisições e transformações corporativas com precisão.'
+                  value: '60+',
+                  label: 'Clientes Apoiados',
+                  description: 'PMEs, startups e empreendedores acompanhados com rigor técnico e estratégia personalizada.'
                 },
                 {
                   value: '25%',
                   label: 'Ganho Médio de Eficiência',
-                  description: 'Ajudando as empresas a optimizar as operações e maximizar a lucratividade.'
+                  description: 'Operações optimizadas e resultados financeiros mensuráveis para cada cliente.'
                 }
               ].map((stat, idx) => (
                 <motion.div
@@ -533,22 +533,25 @@ export default function LandingPage() {
             variants={fadeUp}
             className="mt-16"
           >
+            <p className="text-center text-sm font-medium mb-8" style={{ color: 'hsl(var(--dark-section-muted))' }}>
+              Crescimento de clientes activos — Angola &amp; Portugal (2025)
+            </p>
             <div className="flex items-end justify-center gap-12 h-64">
               {[
-                { month: '03-25', value: 20 },
-                { month: '04-25', value: 36 },
-                { month: '05-25', value: 80 },
-                { month: '06-25', value: 62 }
+                { month: '1.º Trim.', value: 35 },
+                { month: '2.º Trim.', value: 52 },
+                { month: '3.º Trim.', value: 68 },
+                { month: '4.º Trim.', value: 85 }
               ].map((bar, idx) => (
                 <div key={idx} className="flex flex-col items-center gap-3">
-                  <div className="text-sm font-semibold" style={{ color: bar.value === 80 ? 'hsl(var(--accent))' : 'hsl(var(--dark-section-text))' }}>
+                  <div className="text-sm font-semibold" style={{ color: bar.value === 85 ? 'hsl(var(--accent))' : 'hsl(var(--dark-section-text))' }}>
                     {bar.value}%
                   </div>
                   <div
                     className="w-16 rounded-t-lg transition-all duration-1000"
                     style={{
                       height: `${bar.value * 2.5}px`,
-                      backgroundColor: bar.value === 80 ? 'hsl(var(--accent))' : 'rgba(255, 255, 255, 0.4)'
+                      backgroundColor: bar.value === 85 ? 'hsl(var(--accent))' : 'rgba(255, 255, 255, 0.4)'
                     }}
                   ></div>
                   <div className="text-xs" style={{ color: 'hsl(var(--dark-section-muted))' }}>
