@@ -193,8 +193,8 @@ export default function LandingPage() {
               className="relative h-[500px] md:h-[700px]"
             >
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80"
-                alt="Consultor profissional"
+                src="/braulia-hero.png"
+                alt="Bráulia Silvestre — Conta Silvestre"
                 className="w-full h-full object-cover rounded-2xl shadow-xl"
               />
               {/* Carousel Dots */}
@@ -377,7 +377,7 @@ export default function LandingPage() {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/5]">
                 <img
-                  src="/braulia-silvestre.jpg"
+                  src="/braulia-perfil.png"
                   alt="Bráulia Silvestre — Fundadora da Conta Silvestre"
                   className="w-full h-full object-cover"
                 />
@@ -579,7 +579,7 @@ export default function LandingPage() {
             >
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden group shadow-2xl">
                 <img
-                  src="/braulia-silvestre.jpg"
+                  src="/braulia-trabalho.png"
                   alt="Bráulia Silvestre"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
@@ -706,7 +706,7 @@ export default function LandingPage() {
 
             {/* Card 4 (col 2, row 2) */}
             <motion.div variants={fadeUp} className="md:col-start-2 md:row-start-2 rounded-3xl overflow-hidden min-h-[300px]">
-              <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80" alt="Profissional" className="w-full h-full object-cover" />
+              <img src="/braulia-trabalho.png" alt="Bráulia Silvestre" className="w-full h-full object-cover" />
             </motion.div>
 
             {/* Card 5 & 6 Stacked in col 3, row 2 */}
@@ -857,7 +857,7 @@ export default function LandingPage() {
 
             {/* Card 6 (Image CTA) */}
             <motion.div variants={fadeUp} className="break-inside-avoid relative rounded-2xl overflow-hidden shadow-sm aspect-[4/5]">
-              <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&q=80" alt="Pronto para começar" className="w-full h-full object-cover" />
+              <img src="/braulia-hero.png" alt="Bráulia Silvestre" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-black/20"></div>
               <div className="absolute bottom-4 right-4 left-4 bg-white rounded-xl p-6">
                 <h4 className="text-lg font-bold mb-4 leading-tight text-foreground" style={{ fontFamily: 'var(--app-font-serif)' }}>
