@@ -523,7 +523,7 @@ export default function LandingPage() {
               whileInView="visible"
               viewport={{ once: true }}
               variants={staggerContainer}
-              className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-4 md:gap-8"
+              className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-0"
             >
               {[
                 {
@@ -546,10 +546,16 @@ export default function LandingPage() {
                   key={idx}
                   variants={fadeUp}
                   className={[
+                    // All stats get symmetric horizontal padding on sm+
+                    'sm:px-8 md:px-10',
+                    // First stat: no left padding on sm+
+                    idx === 0 ? 'sm:pl-0' : '',
+                    // Last stat: no right padding on sm+
+                    idx === 2 ? 'sm:pr-0' : '',
                     // On mobile: bottom border separator (except last)
-                    // On sm+: right border separator (except last)
+                    // On sm+: right border separator on first two
                     idx < 2
-                      ? 'border-b sm:border-b-0 sm:border-r border-white/20 pb-6 sm:pb-0 sm:pr-4 md:pr-6'
+                      ? 'border-b sm:border-b-0 sm:border-r border-white/20 pb-6 sm:pb-0'
                       : ''
                   ].join(' ')}
                 >
