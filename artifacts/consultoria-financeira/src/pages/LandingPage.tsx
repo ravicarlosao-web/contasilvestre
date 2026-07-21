@@ -546,21 +546,20 @@ export default function LandingPage() {
                   key={idx}
                   variants={fadeUp}
                   className={[
-                    // All stats get symmetric horizontal padding on sm+
-                    'sm:px-8 md:px-10',
-                    // First stat: no left padding on sm+
-                    idx === 0 ? 'sm:pl-0' : '',
-                    // Last stat: no right padding on sm+
-                    idx === 2 ? 'sm:pr-0' : '',
-                    // On mobile: bottom border separator (except last)
-                    // On sm+: right border separator on first two
+                    // min-w-0 is critical: allows grid cells to shrink below content size
+                    'min-w-0',
+                    // Symmetric horizontal padding, removed on outer edges
+                    idx === 0 ? 'sm:pr-8 md:pr-10' : '',
+                    idx === 1 ? 'sm:px-8 md:px-10' : '',
+                    idx === 2 ? 'sm:pl-8 md:pl-10' : '',
+                    // On mobile: bottom border (except last); on sm+: right border on first two
                     idx < 2
                       ? 'border-b sm:border-b-0 sm:border-r border-white/20 pb-6 sm:pb-0'
                       : ''
                   ].join(' ')}
                 >
                   <div
-                    className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-1 sm:mb-2"
+                    className="text-2xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-1 sm:mb-2 break-words"
                     style={{ color: 'hsl(var(--accent))' }}
                   >
                     {stat.value}
