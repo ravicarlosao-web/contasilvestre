@@ -8,9 +8,6 @@ out-tsc
 .expo
 .expo-shared
 
-# Vercel API bundle (generated during build)
-api/_bundle/
-
 # dependencies
 node_modules
 
