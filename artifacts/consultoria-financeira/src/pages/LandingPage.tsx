@@ -365,70 +365,72 @@ export default function LandingPage() {
       {/* ABOUT US */}
       <section id="sobre" className="py-24 bg-muted/30">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          {/* Headline Block */}
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={fadeUp}
-            className="mb-16"
-          >
-            <div className="flex items-center gap-2 text-foreground/60 mb-4">
-              <Plus size={20} />
-              <span className="text-sm font-medium">Sobre nós</span>
-            </div>
-            <h2 className="text-4xl md:text-5xl font-bold leading-tight max-w-4xl" style={{ fontFamily: 'var(--app-font-serif)' }}>
-              Somos mais do que consultores — somos parceiros de confiança, comprometidos em ajudar empresas e indivíduos a lidar com a complexidade financeira com clareza e confiança.
-            </h2>
-          </motion.div>
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
 
-          {/* Three Column Block */}
-          <div className="grid lg:grid-cols-3 gap-8">
-            {/* Left Image */}
+            {/* Left — Founder Photo */}
             <motion.div
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
               variants={fadeUp}
-              className="hidden lg:block"
+              className="relative"
             >
-              <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80"
-                alt="Profissional em trabalho"
-                className="w-full h-full object-cover rounded-2xl shadow-lg"
-              />
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/5]">
+                <img
+                  src="/braulia-silvestre.jpg"
+                  alt="Bráulia Silvestre — Fundadora da Conta Silvestre"
+                  className="w-full h-full object-cover"
+                />
+                {/* Subtle overlay badge at the bottom */}
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-foreground/80 to-transparent p-6">
+                  <p className="text-white font-semibold text-lg" style={{ fontFamily: 'var(--app-font-serif)' }}>Bráulia Silvestre</p>
+                  <p className="text-white/80 text-sm">Fundadora & Directora</p>
+                </div>
+              </div>
             </motion.div>
 
-            {/* Center Content */}
+            {/* Right — Content */}
             <motion.div
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
               variants={fadeUp}
               transition={{ delay: 0.2 }}
-              className="lg:col-span-1 space-y-6"
+              className="space-y-6"
             >
-              <p className="text-muted-foreground leading-relaxed">
-                Com décadas de experiência combinada, a nossa equipa traz conhecimento profundo de diversos sectores, permitindo-nos oferecer estratégias personalizadas que se alinham com os seus objectivos únicos.
+              {/* Badge */}
+              <div className="flex items-center gap-2 text-foreground/60">
+                <Plus size={20} />
+                <span className="text-sm font-medium">Sobre</span>
+              </div>
+
+              {/* Title */}
+              <h2 className="text-4xl md:text-5xl font-bold leading-tight" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                Quem é a Conta Silvestre?
+              </h2>
+
+              {/* Paragraphs */}
+              <p className="text-muted-foreground leading-relaxed text-lg">
+                Eu sou Bráulia Silvestre e sou a fundadora da Conta Silvestre. Estou aqui para transformar os números do seu negócio em oportunidades de sucesso.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Construímos relações duradouras baseadas em confiança, transparência e resultados comprovados. Cada cliente recebe atenção dedicada e orientação especializada.
+                Sou especialista em Contabilidade, Auditoria, Fiscalidade e Finanças Empresariais, com foco na gestão estratégica e otimização financeira para empresas e empreendedores.
               </p>
 
-              {/* Checklist */}
-              <div className="space-y-4 pt-4">
+              {/* Credentials Checklist */}
+              <div className="space-y-4 pt-2">
                 {[
                   {
-                    title: 'Experiência',
-                    description: 'Profundo conhecimento da indústria com resultados comprovados'
+                    title: 'Formação em Economia',
+                    description: 'Economista especializada em Contabilidade e Auditoria'
                   },
                   {
-                    title: 'Integridade',
-                    description: 'Orientação transparente e ética em cada etapa'
+                    title: 'Pós-Graduação — ISEG',
+                    description: 'Pós-Graduada em Auditoria, Risco e Cibersegurança na Lisbon School of Economics and Management'
                   },
                   {
-                    title: 'Parceria',
-                    description: 'Uma abordagem que coloca o cliente em primeiro lugar, baseada na confiança e na colaboração'
+                    title: 'Mestrado — ENEB',
+                    description: 'Mestranda em Comércio Internacional na Escuela de Negocios Europea de Barcelona'
                   }
                 ].map((item, idx) => (
                   <div key={idx} className="flex gap-3">
@@ -436,7 +438,7 @@ export default function LandingPage() {
                       <Check size={14} className="text-background" />
                     </div>
                     <div>
-                      <h4 className="font-semibold mb-1">{item.title}</h4>
+                      <h4 className="font-semibold mb-0.5">{item.title}</h4>
                       <p className="text-sm text-muted-foreground">{item.description}</p>
                     </div>
                   </div>
@@ -445,28 +447,13 @@ export default function LandingPage() {
 
               <a
                 href="#"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-foreground text-background font-medium hover:opacity-90 transition-opacity mt-6"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-foreground text-background font-medium hover:opacity-90 transition-opacity mt-4"
               >
-                Mais sobre a nossa história
+                Mais sobre a Bráulia
                 <ArrowUpRight size={18} />
               </a>
             </motion.div>
 
-            {/* Right Image */}
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              variants={fadeUp}
-              transition={{ delay: 0.4 }}
-              className="hidden lg:block"
-            >
-              <img
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80"
-                alt="Profissional em reunião"
-                className="w-full h-full object-cover rounded-2xl shadow-lg"
-              />
-            </motion.div>
           </div>
         </div>
       </section>
