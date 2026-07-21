@@ -301,38 +301,32 @@ export default function LandingPage() {
               {
                 title: 'Planeamento Financeiro',
                 description: 'Crie um roteiro financeiro sólido, projectado para garantir o seu futuro e impulsionar o crescimento sustentável.',
-                gradient: 'from-blue-900 to-blue-700',
-                icon: '📊'
+                image: '/services/planeamento-financeiro.jpg'
               },
               {
                 title: 'Gestão de Património',
                 description: 'Proteja, faça crescer e transfira riqueza com estratégias alinhadas aos seus objectivos e valores.',
-                gradient: 'from-slate-800 to-slate-600',
-                icon: '🏛️'
+                image: '/services/gestao-patrimonio.jpg'
               },
               {
                 title: 'Consultoria de Portfólio',
                 description: 'Optimize os investimentos com insights de especialistas para equilibrar o risco e maximizar os retornos.',
-                gradient: 'from-indigo-900 to-indigo-700',
-                icon: '📈'
+                image: '/services/consultoria-portfolio.jpg'
               },
               {
                 title: 'Fusões e Aquisições',
                 description: 'Navegue por negócios complexos com precisão, da avaliação à integração, garantindo transições perfeitas.',
-                gradient: 'from-navy-900 to-blue-800',
-                icon: '🤝'
+                image: '/services/fusoes-aquisicoes.jpg'
               },
               {
                 title: 'Garantia de Sustentabilidade',
                 description: 'Fortalecer a confiança com as partes interessadas através de relatórios de sustentabilidade transparentes.',
-                gradient: 'from-emerald-900 to-emerald-700',
-                icon: '🌿'
+                image: '/services/sustentabilidade.jpg'
               },
               {
                 title: 'Optimização de Negócios',
                 description: 'Simplifique as operações e desbloqueie a eficiência para aumentar a lucratividade e o desempenho.',
-                gradient: 'from-amber-800 to-amber-600',
-                icon: '⚙️'
+                image: '/services/optimizacao-negocios.jpg'
               }
             ].map((service, idx) => (
               <motion.div
@@ -340,8 +334,12 @@ export default function LandingPage() {
                 variants={fadeUp}
                 className="group bg-card rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
               >
-                <div className={`aspect-[4/3] bg-gradient-to-br ${service.gradient} flex items-center justify-center group-hover:scale-105 transition-transform duration-500`}>
-                  <span className="text-7xl opacity-80 group-hover:scale-110 transition-transform duration-500">{service.icon}</span>
+                <div className="aspect-[4/3] overflow-hidden">
+                  <img
+                    src={service.image}
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
                 </div>
                 <div className="p-6">
                   <h3 className="text-xl font-bold mb-3" style={{ fontFamily: 'var(--app-font-serif)' }}>
