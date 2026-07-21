@@ -3,7 +3,7 @@
 
   "installCommand": "pnpm install --frozen-lockfile",
 
-  "buildCommand": "BASE_PATH=/ PORT=5173 pnpm --filter @workspace/consultoria-financeira run build",
+  "buildCommand": "pnpm --filter @workspace/api-server run build:vercel && BASE_PATH=/ PORT=5173 pnpm --filter @workspace/consultoria-financeira run build",
 
   "outputDirectory": "artifacts/consultoria-financeira/dist/public",
 
