@@ -1,0 +1,125 @@
+# PROMPT PARA REPLIT — Site de Consultoria Financeira (estilo Koddam)
+
+> **Instrução de uso:** Cole este prompt completo no Replit AI Agent e anexe as 7 imagens de referência (screenshots do site Koddam) junto com ele. O agente deve seguir a ordem das secções exatamente como descrito abaixo, tratando o site como **uma única landing page (scroll único)**, e não como páginas separadas — por isso o header/navbar deve ser criado **UMA ÚNICA VEZ** (fixo/sticky no topo) e não deve ser repetido dentro de cada secção, mesmo que apareça nas imagens de referência em todos os screenshots (isso acontece porque as imagens são apenas capturas de diferentes pontos do scroll da mesma página).
+
+---
+
+## CONTEXTO GERAL DO PROJECTO
+
+Quero que crie uma landing page completa para uma empresa de consultoria financeira, inspirada no design que vou anexar em imagens (screenshots de um site chamado "Koddam"). Não é para copiar o nome nem o texto exacto — é para usar como **referência visual de layout, espaçamento, tipografia e estrutura**. O conteúdo (textos, nome da marca, etc.) deve ser adaptado depois, mas por agora segue fielmente a estrutura visual.
+
+**Requisitos técnicos:**
+- Stack: React + Tailwind CSS (ou HTML/CSS/JS puro, o que for mais rápido de implementar no Replit)
+- Site 100% responsivo (mobile, tablet, desktop)
+- **TODO o conteúdo do site deve estar em Português** (Português de Angola/Portugal, não Português do Brasil — evitar gerúndio excessivo tipo "estamos ajudando", preferir "estamos a ajudar")
+- Fontes: usar uma serif elegante para os títulos grandes (tipo "Playfair Display" ou similar) e uma sans-serif limpa para o corpo de texto (tipo "Inter" ou "General Sans")
+- Paleta de cores: fundo bege/off-white claro (#F5F4F0 aprox.), preto (#0A0A0A) para textos e botões principais, e um verde-limão/pistache (#C4F17E aprox.) como cor de destaque (accent), e uma secção em verde-escuro petróleo (#0D2B22 aprox.) para a parte de estatísticas
+- Cantos arredondados em botões, cards e badges (border-radius generoso, tipo pill/rounded-xl)
+- Vou anexar 7 imagens de referência na ordem exacta das secções do site — usa-as como guia visual secção por secção
+
+---
+
+## HEADER / NAVBAR (criar UMA VEZ, fixo no topo, não repetir)
+
+- Logo à esquerda: ícone simples (dois quadrados/losangos pretos) + nome da marca ao lado
+- Menu central: "Lar" (com fundo verde-limão em pill, indicando página activa), "Sobre", "Serviços", "Recursos", "Preços"
+- Botão à direita: "Contate-nos" — botão preto, texto branco, cantos arredondados tipo pill
+- Fundo branco, com uma linha fina de separação por baixo
+- Deve ficar fixo/sticky no topo ao fazer scroll
+
+---
+
+## SECÇÃO 1 — HERO (topo da página, logo abaixo do header)
+
+**Layout:** dividido em duas colunas — texto à esquerda, imagem à direita (ocupa metade da largura, altura total da secção)
+
+**Coluna esquerda:**
+- Badge pequeno preto com texto branco: "Mais bem avaliado"
+- Ao lado do badge, texto cinza pequeno: "Excelência em consultoria financeira e contábil"
+- Título grande em serif (tamanho enorme, ~64-72px): "Consultoria financeira estratégica para um crescimento duradouro"
+- Parágrafo de apoio em cinza, tamanho médio: "Orientação especializada em planejamento financeiro, gestão de patrimônio e otimização de negócios."
+- Dois botões lado a lado:
+  - Botão 1 (fundo lilás/roxo claro, texto preto): "Nossos Serviços"
+  - Botão 2 (fundo preto, texto branco, com ícone de seta ↗): "Contate-nos"
+
+**Coluna direita:**
+- Imagem grande ocupando toda a altura da secção (foto de um homem de fato a guardar uma carteira no bolso do casaco) — usar imagem de stock similar
+- Pequenos indicadores de carrossel (bolinhas) no canto inferior da imagem
+
+---
+
+## SECÇÃO 2 — LOGOS DE CONFIANÇA (imediatamente a seguir ao Hero)
+
+- Texto centralizado pequeno acima dos logos: "Confiado por empresas líderes em todo o mundo"
+- Fila horizontal com 8 logótipos de empresas fictícias (nomes tipo "Bloom", "Tenq", "Northbyte", "Liva", "Krona", "Velto", "Sonar" — cada um com um pequeno ícone geométrico ao lado do nome), todos em preto/cinza, alinhados e espaçados uniformemente
+- Uma linha fina horizontal separa esta secção da seguinte
+
+---
+
+## SECÇÃO 3 — INTRODUÇÃO AOS SERVIÇOS (título da secção de serviços)
+
+**Layout:** duas colunas — esquerda com badge + título, direita com parágrafo de apoio
+
+- Badge pequeno com ícone "+" circular preto + texto: "Nossos Serviços"
+- Título grande em serif: "Consultoria abrangente para todas as necessidades financeiras"
+- À direita, parágrafo em cinza: "Do planejamento estratégico ao crescimento sustentável, nossas soluções personalizadas ajudam empresas e indivíduos a alcançar clareza, segurança e sucesso a longo prazo."
+
+---
+
+## SECÇÃO 4 — GRELHA DE SERVIÇOS (parte 1 — 3 cards, logo a seguir à secção 3, faz parte do mesmo bloco visual)
+
+Grelha de 3 colunas, cada card com: imagem no topo (cantos arredondados), título em baixo, parágrafo curto, e botão preto "Mais detalhes" com seta.
+
+1. **Planejamento Financeiro** — imagem de calculadora/documentos fiscais — "Crie um roteiro financeiro sólido, projetado para garantir seu futuro e impulsionar o crescimento sustentável."
+2. **Gestão de Patrimônio** — imagem de duas pessoas a dar high-five num escritório — "Proteja, cresça e transfira riqueza com estratégias alinhadas aos seus objetivos e valores."
+3. **Consultoria de Portfólio** — imagem de reunião de equipa em sala de conferências — "Otimize os investimentos com insights de especialistas para equilibrar o risco e maximizar os retornos."
+
+---
+
+## SECÇÃO 5 — GRELHA DE SERVIÇOS (parte 2 — mais 3 cards, mesmo estilo, imediatamente a seguir à secção 4, sem título novo)
+
+1. **Fusões e Aquisições** — imagem de aperto de mão de negócios — "Navegue por negócios complexos com precisão, da avaliação à integração, garantindo transições perfeitas."
+2. **Garantia de Sustentabilidade** — imagem de uma mão a segurar uma pinha — "Fortalecer a confiança com as partes interessadas por meio de relatórios de sustentabilidade transparentes."
+3. **Otimização de negócios** — imagem de duas pessoas a conversar com um laptop — "Simplifique as operações e desbloqueie a eficiência para aumentar a lucratividade e o desempenho."
+
+---
+
+## SECÇÃO 6 — SOBRE NÓS
+
+**Bloco 1 (título):**
+- Badge "Sobre nós" com ícone "+"
+- Título grande em serif: "Somos mais do que consultores — somos consultores confiáveis, comprometidos em ajudar empresas e indivíduos a lidar com a complexidade financeira com clareza e confiança."
+
+**Bloco 2 (3 colunas: imagem pequena | texto | imagem grande):**
+- Coluna esquerda: imagem pequena e vertical de uma mulher a trabalhar num escritório
+- Coluna central:
+  - Parágrafo 1: "Com décadas de experiência combinada em finanças, contabilidade e estratégia corporativa, nossa equipe oferece soluções que equilibram inovação com confiabilidade. De startups a empresas globais, capacitamos clientes a alcançar crescimento sustentável, otimizar o desempenho e criar valor a longo prazo."
+  - Parágrafo 2: "Em nossa essência, acreditamos na precisão, transparência e na construção de parcerias duradouras que vão além dos números."
+  - Lista com 3 itens, cada um com ícone de "check" circular preto:
+    1. **Experiência** — "Profundo conhecimento da indústria com resultados comprovados"
+    2. **Integridade** — "Orientação transparente e ética em cada etapa"
+    3. **Parceria** — "Uma abordagem que coloca o cliente em primeiro lugar, baseada na confiança e na colaboração"
+  - Botão preto pill com seta: "Mais sobre nossa história"
+- Coluna direita: imagem grande vertical (mais alta que a esquerda) de um homem de fato a trabalhar numa secretária com computador
+
+---
+
+## SECÇÃO 7 — IMPACTO / ESTATÍSTICAS (fundo verde-escuro petróleo, secção final desta primeira fase)
+
+- Fundo em verde-escuro (#0D2B22 aprox.), texto em branco/verde-limão
+- Badge "+" e título à esquerda: "Nosso impacto nos negócios"
+- 3 blocos de estatísticas lado a lado, separados por linhas verticais finas, números grandes em verde-limão:
+  1. **$1B+** — "Ativos Gerenciados" — "Orientar clientes com estratégias confiáveis de gestão de patrimônio e portfólio."
+  2. **300+** — "Transações bem-sucedidas" — "Impulsionando fusões, aquisições e transformações corporativas com precisão."
+  3. **25%** — "Ganho médio de eficiência" — "Ajudando as empresas a otimizar as operações e maximizar a lucratividade."
+- Abaixo, um gráfico de barras simples (estilo minimalista) com 4 barras representando meses (03-25, 04-25, 05-25, 06-25), com valores percentuais no topo de cada barra (20%, 36%, 80%, e uma 4ª barra), a barra mais alta destacada em verde-limão e as outras em branco/cinza-claro
+
+---
+
+## OBSERVAÇÕES FINAIS PARA O AGENTE
+
+- Respeita a ordem exacta das secções: Header (único) → Hero → Logos → Intro Serviços → Grelha Serviços 1 → Grelha Serviços 2 → Sobre Nós (bloco 1) → Sobre Nós (bloco 2) → Impacto/Estatísticas
+- Não dupliques o header/navbar em cada secção — ele é um único componente fixo no topo de toda a página
+- Usa imagens de placeholder de bancos gratuitos (Unsplash/Pexels) com temas de negócios, escritórios e finanças, semelhantes às imagens anexadas
+- Mantém consistência de espaçamento vertical generoso entre secções (padding grande, sensação "premium"/arejada)
+- No final, deixa a estrutura pronta para eu poder adicionar mais secções (ex: Preços, Depoimentos, Rodapé) a seguir

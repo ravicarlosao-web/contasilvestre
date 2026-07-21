@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Consultoria Financeira"
+version = "1.0.0"
+id = "artifacts/consultoria-financeira"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19970
+
+[services.development]
+run = "pnpm --filter @workspace/consultoria-financeira run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/consultoria-financeira", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/consultoria-financeira/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19970"
+BASE_PATH = "/"
