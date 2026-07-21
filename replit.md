@@ -1,6 +1,6 @@
-# [Project name]
+# Consultoria Financeira
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A financial consulting website (React/Vite) with an Express 5 API backend and PostgreSQL database.
 
 ## Run & Operate
 
