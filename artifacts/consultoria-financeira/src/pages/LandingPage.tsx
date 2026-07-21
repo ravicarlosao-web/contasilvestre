@@ -56,12 +56,9 @@ export default function LandingPage() {
           <div className="flex items-center justify-between h-20">
             {/* Logo */}
             <div className="flex items-center gap-3">
-              <div className="relative w-8 h-8">
-                <div className="absolute inset-0 bg-foreground transform rotate-45 rounded-sm"></div>
-                <div className="absolute inset-0 bg-foreground transform rotate-45 translate-x-1 translate-y-1 rounded-sm opacity-60"></div>
-              </div>
+              <img src="/logo.png" alt="Conta Silvestre" className="h-10 w-10 object-contain" />
               <span className="text-xl font-semibold" style={{ fontFamily: 'var(--app-font-serif)' }}>
-                FinConsult
+                Conta Silvestre
               </span>
             </div>
 
@@ -1074,12 +1071,9 @@ export default function LandingPage() {
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="relative w-8 h-8">
-                  <div className="absolute inset-0 bg-foreground transform rotate-45 rounded-sm"></div>
-                  <div className="absolute inset-0 bg-foreground transform rotate-45 translate-x-1 translate-y-1 rounded-sm opacity-60"></div>
-                </div>
+                <img src="/logo.png" alt="Conta Silvestre" className="h-10 w-10 object-contain" />
                 <span className="text-xl font-semibold" style={{ fontFamily: 'var(--app-font-serif)' }}>
-                  FinConsult
+                  Conta Silvestre
                 </span>
               </div>
               <p className="text-sm text-muted-foreground">
