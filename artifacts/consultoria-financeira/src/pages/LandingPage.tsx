@@ -563,69 +563,67 @@ export default function LandingPage() {
 
       {/* NOSSA EQUIPE */}
       <section className="py-24 bg-background">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            {/* Left Column */}
+        <div className="max-w-5xl mx-auto px-6 lg:px-8">
+          <div className="grid md:grid-cols-2 gap-16 items-center">
+
+            {/* Left — Foto em destaque */}
             <motion.div
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
               variants={fadeUp}
+              className="relative"
+            >
+              <div className="relative aspect-[3/4] rounded-2xl overflow-hidden group shadow-2xl">
+                <img
+                  src="/braulia-silvestre.jpg"
+                  alt="Bráulia Silvestre"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-x-0 bottom-0 p-4">
+                  <div className="bg-white rounded-xl p-4 shadow-lg">
+                    <div className="font-bold text-foreground">Bráulia Silvestre</div>
+                    <div className="text-sm text-muted-foreground">Fundadora &amp; Economista</div>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Right — Texto */}
+            <motion.div
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={fadeUp}
+              transition={{ delay: 0.2 }}
             >
               <div className="flex items-center gap-2 text-foreground/60 mb-4">
                 <Plus size={20} />
-                <span className="text-sm font-medium">A nossa equipa</span>
+                <span className="text-sm font-medium">Fundadora</span>
               </div>
               <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-6" style={{ fontFamily: 'var(--app-font-serif)' }}>
-                Liderança que inspira confiança
+                Uma consultora, um compromisso
               </h2>
               <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-                A nossa equipa de liderança reúne visão estratégica e excelência operacional, o que garante que cada cliente recebe orientação especializada e resultados mensuráveis.
+                Bráulia Silvestre combina rigor técnico com uma abordagem próxima e estratégica, ajudando cada cliente a transformar números em decisões financeiras mais inteligentes.
               </p>
               <div className="flex flex-wrap gap-4">
                 <a
-                  href="#"
+                  href="#sobre"
                   className="px-8 py-4 rounded-full bg-secondary text-secondary-foreground font-medium hover:opacity-90 transition-opacity"
                 >
-                  Conhecer a equipa
+                  Conheça a Bráulia
                 </a>
                 <a
-                  href="#"
+                  href="#contacto"
                   className="px-8 py-4 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity inline-flex items-center gap-2"
                 >
-                  Oportunidades de carreira
+                  Contacte-nos
                   <ArrowUpRight size={18} />
                 </a>
               </div>
             </motion.div>
 
-            {/* Right Column - Cards */}
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              variants={staggerContainer}
-              className="grid grid-cols-2 gap-6"
-            >
-              <motion.div variants={fadeUp} className="relative aspect-[3/4] rounded-2xl overflow-hidden group">
-                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80" alt="Daniel Morgan" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                <div className="absolute inset-x-0 bottom-0 p-4">
-                  <div className="bg-white rounded-xl p-4 shadow-lg">
-                    <div className="font-bold text-foreground">Daniel Morgan</div>
-                    <div className="text-sm text-muted-foreground">Presidente</div>
-                  </div>
-                </div>
-              </motion.div>
-              <motion.div variants={fadeUp} className="relative aspect-[3/4] rounded-2xl overflow-hidden group mt-8">
-                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Sofia Bennett" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                <div className="absolute inset-x-0 bottom-0 p-4">
-                  <div className="bg-white rounded-xl p-4 shadow-lg">
-                    <div className="font-bold text-foreground">Sofia Bennett</div>
-                    <div className="text-sm text-muted-foreground">Gerente de Negócios</div>
-                  </div>
-                </div>
-              </motion.div>
-            </motion.div>
           </div>
         </div>
       </section>
