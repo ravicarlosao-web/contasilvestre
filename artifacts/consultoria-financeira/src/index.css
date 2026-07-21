@@ -399,3 +399,12 @@
     inset: -1px;
   }
 }
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@theme inline {
+  --animate-marquee: marquee 24s linear infinite;
+}

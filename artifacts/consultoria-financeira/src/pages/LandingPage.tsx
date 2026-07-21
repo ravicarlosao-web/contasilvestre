@@ -221,33 +221,36 @@ export default function LandingPage() {
             Confiado por empresas líderes em todo o mundo
           </motion.p>
 
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={staggerContainer}
-            className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-8 items-center"
-          >
-            {[
-              { name: 'sonar', icon: '◆' },
-              { name: 'BLOOM', icon: '●' },
-              { name: 'TENQ', icon: '▲' },
-              { name: 'northbyte', icon: '◢' },
-              { name: 'liva', icon: '◯' },
-              { name: 'krona', icon: '◆' },
-              { name: 'velto', icon: '▼' },
-              { name: 'SONAR', icon: '■' }
-            ].map((company, idx) => (
-              <motion.div
-                key={idx}
-                variants={fadeUp}
-                className="flex items-center justify-center gap-2 text-foreground/60"
-              >
-                <span className="text-xl">{company.icon}</span>
-                <span className="font-semibold text-sm">{company.name}</span>
-              </motion.div>
-            ))}
-          </motion.div>
+          <div className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_15%,black_85%,transparent)]">
+            <div className="flex w-max animate-marquee gap-16 items-center">
+              {[
+                { name: 'sonar', icon: '◆' },
+                { name: 'BLOOM', icon: '●' },
+                { name: 'TENQ', icon: '▲' },
+                { name: 'northbyte', icon: '◢' },
+                { name: 'liva', icon: '◯' },
+                { name: 'krona', icon: '◆' },
+                { name: 'velto', icon: '▼' },
+                { name: 'SONAR', icon: '■' },
+                { name: 'sonar', icon: '◆' },
+                { name: 'BLOOM', icon: '●' },
+                { name: 'TENQ', icon: '▲' },
+                { name: 'northbyte', icon: '◢' },
+                { name: 'liva', icon: '◯' },
+                { name: 'krona', icon: '◆' },
+                { name: 'velto', icon: '▼' },
+                { name: 'SONAR', icon: '■' },
+              ].map((company, idx) => (
+                <div
+                  key={idx}
+                  className="flex items-center gap-2 text-foreground/50 hover:text-foreground/80 transition-colors shrink-0"
+                >
+                  <span className="text-xl">{company.icon}</span>
+                  <span className="font-semibold text-sm tracking-wide">{company.name}</span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
