@@ -1,0 +1,126 @@
+SECÇÃO — NOSSA EQUIPE (liderança)
+
+Layout: duas colunas — texto à esquerda, duas fotos de perfil lado a lado à direita
+
+Coluna esquerda:
+
+Badge com ícone "+": "Nossa equipe"
+Título grande em serif: "Liderança que inspira confiança"
+Parágrafo em cinza: "Nossa equipe de liderança reúne visão estratégica e excelência operacional, garantindo que cada cliente receba orientação especializada e resultados mensuráveis."
+Dois botões lado a lado:
+Botão 1 (fundo lilás claro, texto preto): "Conheça a equipe"
+Botão 2 (fundo preto, texto branco, com seta ↗): "Oportunidades de carreira"
+
+Coluna direita:
+
+Dois cards de foto verticais lado a lado (retrato, canto arredondado), cada um com uma etiqueta branca sobreposta na base da foto contendo nome + cargo:
+Foto de homem de fato — Daniel Morgan — "Presidente"
+Foto de mulher — Sofia Bennett — "Gerente de Negócios"
+SECÇÃO — "POR QUE OS CLIENTES NOS ESCOLHEM" (grelha tipo bento, cards de tamanhos e cores diferentes)
+
+Layout: grelha assimétrica tipo "bento" com 3 colunas e 2 linhas, cada célula com uma cor de fundo distinta, formando um mosaico:
+
+Card 1 (canto superior esquerdo, fundo verde-escuro petróleo, texto branco/verde-limão, ocupa 2 linhas de altura):
+Badge branco com ícone "+": "Nossos Valores"
+Título grande em serif: "Por que os clientes nos escolhem"
+Parágrafo: "Vamos além da consultoria tradicional, combinando experiência financeira com visão estratégica."
+Botão branco pill com seta: "Agende uma consulta"
+Card 2 (topo, centro, fundo cinza-claro):
+Ícone de alvo/target (círculo com ponto no centro)
+Título: "Estratégias personalizadas"
+Texto: "Cada cliente recebe soluções financeiras e de negócios personalizadas, alinhadas com seus objetivos específicos."
+Card 3 (topo, direita, fundo verde-limão claro):
+Título: "Crescimento Sustentável"
+Texto: "Concentramo-nos não apenas em resultados imediatos, mas também no valor e na resiliência a longo prazo."
+Gráfico de barras simples por baixo, 3 barras (2022, 2023, 2024) com percentagens no topo (55%, 72%, 87%) — as duas primeiras barras em cinza-escuro, a última em verde-escuro petróleo (destaque)
+Card 4 (baixo, centro, ocupa a largura do card 2, é uma foto):
+Foto de mulher sorridente sentada a uma secretária com laptop, ambiente de escritório claro/minimalista
+Card 5 (inferior esquerdo, fundo lilás/roxo claro):
+Ícone de troféu
+Título: "Experiência que oferece"
+Texto: "Décadas de experiência em finanças e contabilidade garantem soluções precisas, confiáveis e eficazes."
+Card 6 (inferior direito, fundo amarelo-claro):
+Ícone de aperto de mãos
+Título: "Parceria confiável"
+Texto: "Nossa abordagem que coloca o cliente em primeiro lugar é baseada em transparência, integridade e colaboração duradoura."
+
+Nota para o agente: todos os cards desta secção têm cantos bem arredondados (rounded-2xl/3xl) e espaçamento (gap) uniforme entre si, criando um efeito de "mosaico" colorido.
+
+SECÇÃO — DEPOIMENTOS
+
+Bloco de título:
+
+Badge com ícone "+": "Depoimentos"
+Título grande em serif: "O que nossos clientes dizem"
+À direita do título, parágrafo em cinza: "Temos orgulho de fazer parcerias com empresas e indivíduos que confiam em nós para orientar sua jornada financeira."
+
+Grelha de depoimentos (3 colunas, cards de alturas variadas, estilo "masonry"):
+
+Card destaque (fundo preto, texto branco, mais alto que os outros):
+Nome: David Collins — "Fundador, GreenCore Industries"
+Citação: "A equipe nos orientou perfeitamente em uma aquisição complexa. Sua precisão e profissionalismo tornaram o processo mais tranquilo do que jamais imaginamos."
+Dois números de destaque na base: US$ 250 MILHÕES ("Aquisição") e 100% ("Taxa de sucesso")
+Card cinza-claro:
+5 estrelas no topo
+Citação: "A sua experiência em planeamento financeiro deu-nos clareza e confiança na tomada de decisões empresariais importantes. Vimos melhorias notáveis tanto no crescimento quanto na estabilidade."
+Rodapé: foto circular pequena + Laura Mitchell — "CEO, Horizon Tech"
+Card cinza-claro:
+Foto circular pequena + Anita Sharma — "CFO, Grupo EcoBuild"
+Citação: "Com sua consultoria em garantia de sustentabilidade, conseguimos fortalecer a confiança das partes interessadas e, ao mesmo tempo, nos manter à frente dos requisitos regulatórios."
+Card cinza-claro:
+5 estrelas no topo
+Citação: "Seus insights de planejamento financeiro transformaram completamente a abordagem da nossa empresa em relação ao orçamento e à previsão. A clareza e a confiança que adquirimos foram inestimáveis."
+Rodapé: foto circular pequena + Ethan Reynolds — "CFO, Grupo NovaEdge"
+Card cinza-claro:
+Foto circular pequena + Clara Nguyen — "Diretor Geral, Veritas Holdings"
+Citação: "Trabalhar com a equipe deles durante a reestruturação do nosso negócio mudou o jogo. A sua orientação estratégica ajudou-nos a recuperar a estabilidade e a identificar novas oportunidades de crescimento."
+Card de imagem + CTA (substitui o 6º depoimento):
+Foto de fundo (pessoa com café e caderno, ambiente aconchegante) com um cartão branco sobreposto no canto inferior contendo:
+Texto: "Pronto para alcançar resultados como estes?"
+Botão preto pill com seta: "Contate-nos hoje"
+
+Nota: esta grelha deve ter efeito "masonry" (cards com alturas diferentes, alinhados em colunas, não todos com a mesma altura).
+
+SECÇÃO — PERGUNTAS FREQUENTES (FAQ)
+Tudo centralizado no topo:
+Badge com ícone "+": "Perguntas frequentes"
+Título grande em serif: "Perguntas frequentes"
+Parágrafo em cinza: "Compilamos respostas para algumas das perguntas mais comuns sobre nossos serviços de consultoria, processos e parcerias."
+Lista de perguntas em formato acordeão (accordion), cada item é uma barra horizontal com fundo cinza-claro, cantos arredondados, com a pergunta à esquerda e um ícone "+"/"−" circular preto à direita (clicável para expandir/recolher):
+"Com que tipos de clientes você trabalha?" — (este vem aberto por defeito), com a resposta visível: "Fazemos parcerias com indivíduos, startups e organizações estabelecidas em vários setores — de finanças e tecnologia a sustentabilidade e saúde. Nossa abordagem se adapta à escala e aos objetivos de cada cliente."
+"Como você estrutura seus compromissos de consultoria?" — (fechado)
+"Seus serviços são personalizáveis?" — (fechado)
+"Quanto tempo leva um projeto típico de consultoria?" — (fechado)
+(podes adicionar mais 2-3 perguntas relevantes de consultoria financeira para completar a secção)
+Implementar com funcionalidade real de abrir/fechar (JS/React state), não apenas visual estático
+SECÇÃO — BLOG / RECURSOS
+
+Bloco de título:
+
+Badge com ícone "+": "Blog"
+Título grande em serif: "Insights que moldam decisões financeiras mais inteligentes"
+À direita, botão preto pill com seta: "Explorar todos os artigos"
+
+Grelha de 3 artigos (cards): Cada card tem: imagem grande no topo com uma etiqueta/badge branca sobreposta no canto superior esquerdo indicando a categoria, seguida de data + autor, título do artigo (em serif, 2 linhas), e um pequeno resumo em cinza por baixo.
+
+Imagem de pessoa a caminhar numa cidade ao pôr-do-sol — badge "Sustentabilidade" — "30 de setembro de 2025 · Kerep Dipaido" — Título: "O futuro do investimento ético e do impacto no mercado" — resumo: "Explorando como estratégias baseadas em valores moldam..."
+Imagem de pagamento por aproximação/NFC num ambiente escuro — badge "Negócios" — "27 de setembro de 2025 · Kerep Dipaido" — Título: "Aproveitando a tecnologia para simplificar os sistemas financeiros" — resumo: "Soluções digitais que simplificam os relatórios e elevam o..."
+Imagem de rua urbana com arranha-céus — badge "Financeiro" — "15 de setembro de 2025 · Kerep Dipaido" — Título: "Como construir liquidez sem sacrificar o crescimento" — resumo: "Estruturas financeiras inteligentes para manter a agilidade em..."
+SECÇÃO — CTA FINAL (fundo lilás/roxo claro, secção de fecho antes do rodapé)
+Secção de largura total, fundo lilás claro (
+#E9E1FB aprox.), conteúdo centralizado:
+Badge branco com ícone "+": "Entre em contato"
+Título grande em serif, centralizado: "Faça parceria com especialistas que entendam sua visão financeira"
+Parágrafo centralizado em cinza-escuro: "Vamos discutir como nossas soluções de consultoria podem ajudar você a planejar de forma mais inteligente, crescer mais forte e alcançar um sucesso duradouro."
+Dois botões centralizados lado a lado:
+Botão 1 (fundo branco, texto preto): "Nossos Serviços"
+Botão 2 (fundo preto, texto branco, com seta ↗): "Contate-nos"
+Esta secção deve ter bastante padding vertical (sensação de "fecho" grandioso da página, antes de um eventual rodapé)
+OBSERVAÇÕES FINAIS PARA O AGENTE
+Ordem exacta destas novas secções: Nossa Equipe → Por que os clientes nos escolhem (bento) → Depoimentos → FAQ → Blog → CTA Final
+Estas secções entram depois da última secção já existente (Impacto/Estatísticas) — não alteres nada do que já está construído
+Não crie um novo header/navbar — usa o que já existe, partilhado por toda a página
+Usa imagens de placeholder de bancos gratuitos (Unsplash/Pexels) com temas de negócios, escritórios, retratos profissionais e cidades, semelhantes às imagens anexadas
+Mantém a mesma paleta de cores já usada no resto do site (bege, preto, verde-limão, verde-escuro petróleo, lilás, cinza-claro, amarelo-claro) e o mesmo estilo de fontes (serif nos títulos, sans-serif no corpo)
+O acordeão do FAQ deve ter interactividade real (abrir/fechar ao clicar)
+Mantém o mesmo espaçamento vertical generoso entre secções já usado no resto da página

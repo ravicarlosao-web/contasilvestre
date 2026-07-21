@@ -1,9 +1,37 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
-import { ArrowUpRight, Plus, Check, Menu, X } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { ArrowUpRight, Plus, Check, Menu, X, Trophy, Target, Handshake, ChevronDown, ChevronUp } from 'lucide-react';
 
 export default function LandingPage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
+
+  const faqs = [
+    {
+      q: "Com que tipos de clientes trabalham?",
+      a: "Fazemos parcerias com indivíduos, startups e organizações estabelecidas em vários sectores — de finanças e tecnologia a sustentabilidade e saúde. A nossa abordagem adapta-se à escala e aos objectivos de cada cliente."
+    },
+    {
+      q: "Como estruturam os vossos compromissos de consultoria?",
+      a: "Cada compromisso começa com uma avaliação aprofundada das necessidades, seguida de um plano de trabalho personalizado com marcos claros, entregáveis definidos e reuniões de revisão regulares."
+    },
+    {
+      q: "Os vossos serviços são personalizáveis?",
+      a: "Sim. Todas as nossas soluções são construídas em torno dos objectivos específicos do cliente. Não seguimos abordagens genéricas — cada estratégia é concebida de raiz."
+    },
+    {
+      q: "Quanto tempo demora um projecto típico de consultoria?",
+      a: "Depende do âmbito. Os projectos de diagnóstico duram tipicamente 4–6 semanas; os de transformação estratégica podem estender-se de 3 a 12 meses, sempre com revisões periódicas."
+    },
+    {
+      q: "Como garantem a confidencialidade das informações?",
+      a: "Celebramos acordos de confidencialidade com todos os clientes e seguimos protocolos rigorosos de segurança de dados. A sua informação é tratada com o mais alto grau de discrição."
+    },
+    {
+      q: "Trabalham com clientes internacionais?",
+      a: "Sim. Servimos clientes em Portugal, Angola, Moçambique e outros mercados lusófonos, bem como empresas internacionais que operam nesses territórios."
+    }
+  ];
 
   const fadeUp = {
     hidden: { opacity: 0, y: 30 },
@@ -541,6 +569,500 @@ export default function LandingPage() {
                   </div>
                 </div>
               ))}
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* NOSSA EQUIPE */}
+      <section className="py-24 bg-background">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            {/* Left Column */}
+            <motion.div
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={fadeUp}
+            >
+              <div className="flex items-center gap-2 text-foreground/60 mb-4">
+                <Plus size={20} />
+                <span className="text-sm font-medium">A nossa equipa</span>
+              </div>
+              <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-6" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                Liderança que inspira confiança
+              </h2>
+              <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
+                A nossa equipa de liderança reúne visão estratégica e excelência operacional, o que garante que cada cliente recebe orientação especializada e resultados mensuráveis.
+              </p>
+              <div className="flex flex-wrap gap-4">
+                <a
+                  href="#"
+                  className="px-8 py-4 rounded-full bg-secondary text-secondary-foreground font-medium hover:opacity-90 transition-opacity"
+                >
+                  Conhecer a equipa
+                </a>
+                <a
+                  href="#"
+                  className="px-8 py-4 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity inline-flex items-center gap-2"
+                >
+                  Oportunidades de carreira
+                  <ArrowUpRight size={18} />
+                </a>
+              </div>
+            </motion.div>
+
+            {/* Right Column - Cards */}
+            <motion.div
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={staggerContainer}
+              className="grid grid-cols-2 gap-6"
+            >
+              <motion.div variants={fadeUp} className="relative aspect-[3/4] rounded-2xl overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80" alt="Daniel Morgan" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div className="absolute inset-x-0 bottom-0 p-4">
+                  <div className="bg-white rounded-xl p-4 shadow-lg">
+                    <div className="font-bold text-foreground">Daniel Morgan</div>
+                    <div className="text-sm text-muted-foreground">Presidente</div>
+                  </div>
+                </div>
+              </motion.div>
+              <motion.div variants={fadeUp} className="relative aspect-[3/4] rounded-2xl overflow-hidden group mt-8">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Sofia Bennett" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div className="absolute inset-x-0 bottom-0 p-4">
+                  <div className="bg-white rounded-xl p-4 shadow-lg">
+                    <div className="font-bold text-foreground">Sofia Bennett</div>
+                    <div className="text-sm text-muted-foreground">Gerente de Negócios</div>
+                  </div>
+                </div>
+              </motion.div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* POR QUE OS CLIENTES NOS ESCOLHEM (Bento grid) */}
+      <section className="py-24 bg-background">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={staggerContainer}
+            className="grid md:grid-cols-3 md:grid-rows-2 gap-6"
+          >
+            {/* Card 1 (col 1, spans 2 rows) */}
+            <motion.div variants={fadeUp} className="md:col-span-1 md:row-span-2 rounded-3xl p-8 md:p-10 flex flex-col items-start justify-between" style={{ backgroundColor: '#0D2B22' }}>
+              <div>
+                <div className="inline-flex items-center gap-2 bg-white text-foreground px-4 py-2 rounded-full text-sm font-medium mb-12">
+                  <Plus size={16} />
+                  <span>Nossos Valores</span>
+                </div>
+                <h3 className="text-3xl md:text-4xl font-bold text-white mb-6" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                  Porque é que os clientes nos escolhem
+                </h3>
+                <p className="text-white/70 text-lg leading-relaxed mb-12">
+                  Vamos além da consultoria tradicional, ao combinar experiência financeira com visão estratégica.
+                </p>
+              </div>
+              <a href="#" className="inline-flex items-center gap-2 bg-white text-foreground px-6 py-3.5 rounded-full font-medium hover:bg-white/90 transition-colors w-max">
+                Agendar uma consulta
+                <ArrowUpRight size={18} />
+              </a>
+            </motion.div>
+
+            {/* Card 2 (col 2, row 1) */}
+            <motion.div variants={fadeUp} className="md:col-start-2 md:row-start-1 rounded-3xl p-8" style={{ backgroundColor: '#F0EFEB' }}>
+              <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center mb-6">
+                <Target size={24} className="text-foreground" />
+              </div>
+              <h4 className="text-2xl font-bold mb-4" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                Estratégias personalizadas
+              </h4>
+              <p className="text-muted-foreground leading-relaxed">
+                Cada cliente recebe soluções financeiras e de negócios personalizadas, alinhadas com os seus objectivos específicos.
+              </p>
+            </motion.div>
+
+            {/* Card 3 (col 3, row 1) */}
+            <motion.div variants={fadeUp} className="md:col-start-3 md:row-start-1 rounded-3xl p-8 flex flex-col justify-between" style={{ backgroundColor: '#C4F17E' }}>
+              <div>
+                <h4 className="text-2xl font-bold mb-4 text-foreground" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                  Crescimento sustentável
+                </h4>
+                <p className="text-foreground/80 leading-relaxed mb-6">
+                  Concentramo-nos não apenas em resultados imediatos, mas também no valor e na resiliência a longo prazo.
+                </p>
+              </div>
+              {/* Bar chart inline SVG */}
+              <div className="flex items-end gap-3 h-24 mt-auto">
+                <div className="flex flex-col items-center gap-2 flex-1">
+                  <span className="text-xs font-semibold text-foreground/70">55%</span>
+                  <div className="w-full bg-foreground/20 rounded-t-md" style={{ height: '55%' }}></div>
+                  <span className="text-[10px] text-foreground/50">2022</span>
+                </div>
+                <div className="flex flex-col items-center gap-2 flex-1">
+                  <span className="text-xs font-semibold text-foreground/70">72%</span>
+                  <div className="w-full bg-foreground/40 rounded-t-md" style={{ height: '72%' }}></div>
+                  <span className="text-[10px] text-foreground/50">2023</span>
+                </div>
+                <div className="flex flex-col items-center gap-2 flex-1">
+                  <span className="text-xs font-bold text-foreground">87%</span>
+                  <div className="w-full bg-foreground rounded-t-md" style={{ height: '87%' }}></div>
+                  <span className="text-[10px] text-foreground/70">2024</span>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Card 4 (col 2, row 2) */}
+            <motion.div variants={fadeUp} className="md:col-start-2 md:row-start-2 rounded-3xl overflow-hidden min-h-[300px]">
+              <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80" alt="Profissional" className="w-full h-full object-cover" />
+            </motion.div>
+
+            {/* Card 5 & 6 Stacked in col 3, row 2 */}
+            <motion.div variants={staggerContainer} className="md:col-start-3 md:row-start-2 grid grid-rows-2 gap-6">
+              {/* Card 5 (purple) */}
+              <motion.div variants={fadeUp} className="rounded-3xl p-6 flex flex-col justify-center" style={{ backgroundColor: '#E8E4FF' }}>
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center">
+                    <Trophy size={18} className="text-foreground" />
+                  </div>
+                  <h4 className="text-xl font-bold" style={{ fontFamily: 'var(--app-font-serif)' }}>Experiência comprovada</h4>
+                </div>
+                <p className="text-sm text-foreground/80 leading-relaxed">
+                  Décadas de experiência em finanças e contabilidade garantem soluções precisas, fiáveis e eficazes.
+                </p>
+              </motion.div>
+              {/* Card 6 (yellow) */}
+              <motion.div variants={fadeUp} className="rounded-3xl p-6 flex flex-col justify-center" style={{ backgroundColor: '#FFF9E0' }}>
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center">
+                    <Handshake size={18} className="text-foreground" />
+                  </div>
+                  <h4 className="text-xl font-bold" style={{ fontFamily: 'var(--app-font-serif)' }}>Parceria de confiança</h4>
+                </div>
+                <p className="text-sm text-foreground/80 leading-relaxed">
+                  A nossa abordagem baseia-se na transparência, integridade e colaboração duradoura.
+                </p>
+              </motion.div>
+            </motion.div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* DEPOIMENTOS */}
+      <section className="py-24 bg-muted/20">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="grid md:grid-cols-2 gap-12 mb-16 items-end">
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
+              <div className="flex items-center gap-2 text-foreground/60 mb-4">
+                <Plus size={20} />
+                <span className="text-sm font-medium">Depoimentos</span>
+              </div>
+              <h2 className="text-4xl md:text-5xl font-bold leading-tight" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                O que os nossos clientes dizem
+              </h2>
+            </motion.div>
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: 0.2 }}>
+              <p className="text-lg text-muted-foreground leading-relaxed max-w-lg">
+                Temos orgulho em firmar parcerias com empresas e indivíduos que confiam em nós para orientar a sua jornada financeira.
+              </p>
+            </motion.div>
+          </div>
+
+          <motion.div 
+            initial="hidden" 
+            whileInView="visible" 
+            viewport={{ once: true }} 
+            variants={staggerContainer}
+            className="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6"
+          >
+            {/* Card 1 */}
+            <motion.div variants={fadeUp} className="break-inside-avoid bg-foreground text-background rounded-2xl p-8 shadow-sm">
+              <div className="mb-6">
+                <div className="font-bold text-lg">David Collins</div>
+                <div className="text-sm text-background/70">Fundador, GreenCore Industries</div>
+              </div>
+              <p className="text-background/90 text-lg leading-relaxed mb-8 font-medium">
+                "A equipa orientou-nos perfeitamente numa aquisição complexa. A sua precisão e profissionalismo tornaram o processo muito mais tranquilo do que alguma vez imaginamos."
+              </p>
+              <div className="flex items-center justify-between border-t border-background/20 pt-6">
+                <div>
+                  <div className="text-2xl font-bold" style={{ color: 'hsl(var(--accent))' }}>$250M+</div>
+                  <div className="text-sm text-background/70">Aquisição</div>
+                </div>
+                <div className="w-px h-10 bg-background/20"></div>
+                <div>
+                  <div className="text-2xl font-bold" style={{ color: 'hsl(var(--accent))' }}>100%</div>
+                  <div className="text-sm text-background/70">Taxa de sucesso</div>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Card 2 */}
+            <motion.div variants={fadeUp} className="break-inside-avoid bg-card rounded-2xl p-8 shadow-sm border border-border">
+              <div className="text-[#F59E0B] mb-6 text-xl tracking-widest">★★★★★</div>
+              <p className="text-muted-foreground text-base leading-relaxed mb-8">
+                "A vossa experiência em planeamento financeiro deu-nos clareza e confiança na tomada de decisões empresariais importantes. Vimos melhorias notáveis tanto no crescimento como na estabilidade."
+              </p>
+              <div className="flex items-center gap-4">
+                <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground font-bold">
+                  LM
+                </div>
+                <div>
+                  <div className="font-bold text-foreground">Laura Mitchell</div>
+                  <div className="text-sm text-muted-foreground">CEO, Horizon Tech</div>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Card 3 */}
+            <motion.div variants={fadeUp} className="break-inside-avoid bg-card rounded-2xl p-8 shadow-sm border border-border">
+              <div className="flex items-center gap-4 mb-6">
+                <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground font-bold">
+                  AS
+                </div>
+                <div>
+                  <div className="font-bold text-foreground">Anita Sharma</div>
+                  <div className="text-sm text-muted-foreground">CFO, Grupo EcoBuild</div>
+                </div>
+              </div>
+              <p className="text-muted-foreground text-base leading-relaxed">
+                "Com a vossa consultoria em garantia de sustentabilidade, conseguimos fortalecer a confiança das partes interessadas e, ao mesmo tempo, manter-nos à frente dos requisitos regulatórios."
+              </p>
+            </motion.div>
+
+            {/* Card 4 */}
+            <motion.div variants={fadeUp} className="break-inside-avoid bg-card rounded-2xl p-8 shadow-sm border border-border">
+              <div className="text-[#F59E0B] mb-6 text-xl tracking-widest">★★★★★</div>
+              <p className="text-muted-foreground text-base leading-relaxed mb-8">
+                "Os vossos insights de planeamento financeiro transformaram completamente a abordagem da nossa empresa em relação ao orçamento e à previsão. A clareza e a confiança que adquirimos foram inestimáveis."
+              </p>
+              <div className="flex items-center gap-4">
+                <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground font-bold">
+                  ER
+                </div>
+                <div>
+                  <div className="font-bold text-foreground">Ethan Reynolds</div>
+                  <div className="text-sm text-muted-foreground">CFO, Grupo NovaEdge</div>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Card 5 */}
+            <motion.div variants={fadeUp} className="break-inside-avoid bg-card rounded-2xl p-8 shadow-sm border border-border">
+              <div className="flex items-center gap-4 mb-6">
+                <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground font-bold">
+                  CN
+                </div>
+                <div>
+                  <div className="font-bold text-foreground">Clara Nguyen</div>
+                  <div className="text-sm text-muted-foreground">Diretor Geral, Veritas Holdings</div>
+                </div>
+              </div>
+              <p className="text-muted-foreground text-base leading-relaxed">
+                "Trabalhar com a equipa durante a reestruturação do nosso negócio foi transformador. A orientação estratégica ajudou-nos a recuperar a estabilidade e a identificar novas oportunidades de crescimento."
+              </p>
+            </motion.div>
+
+            {/* Card 6 (Image CTA) */}
+            <motion.div variants={fadeUp} className="break-inside-avoid relative rounded-2xl overflow-hidden shadow-sm aspect-[4/5]">
+              <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&q=80" alt="Pronto para começar" className="w-full h-full object-cover" />
+              <div className="absolute inset-0 bg-black/20"></div>
+              <div className="absolute bottom-4 right-4 left-4 bg-white rounded-xl p-6">
+                <h4 className="text-lg font-bold mb-4 leading-tight text-foreground" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                  Pronto para alcançar resultados como estes?
+                </h4>
+                <a href="#contato" className="inline-flex items-center gap-2 bg-foreground text-background px-5 py-2.5 rounded-full text-sm font-medium hover:bg-foreground/90 transition-colors w-max">
+                  Contacte-nos hoje
+                  <ArrowUpRight size={16} />
+                </a>
+              </div>
+            </motion.div>
+
+          </motion.div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-24 bg-background">
+        <div className="max-w-3xl mx-auto px-6 lg:px-8">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="text-center mb-16"
+          >
+            <div className="flex items-center justify-center gap-2 text-foreground/60 mb-4">
+              <Plus size={20} />
+              <span className="text-sm font-medium">Perguntas frequentes</span>
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-6" style={{ fontFamily: 'var(--app-font-serif)' }}>
+              Perguntas frequentes
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Compilámos respostas para algumas das perguntas mais comuns sobre os nossos serviços de consultoria, processos e parcerias.
+            </p>
+          </motion.div>
+
+          <div className="space-y-4">
+            {faqs.map((faq, idx) => {
+              const isOpen = openFaq === idx;
+              return (
+                <motion.div
+                  key={idx}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  variants={fadeUp}
+                  className={`border border-border rounded-2xl overflow-hidden transition-colors duration-300 ${isOpen ? 'bg-card shadow-sm' : 'bg-transparent'}`}
+                >
+                  <button
+                    onClick={() => setOpenFaq(isOpen ? null : idx)}
+                    className="w-full text-left px-6 py-5 flex items-center justify-between gap-4 focus:outline-none"
+                  >
+                    <span className="font-semibold text-foreground text-lg">{faq.q}</span>
+                    <div className={`flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center transition-colors ${isOpen ? 'bg-foreground text-background' : 'bg-muted text-foreground'}`}>
+                      {isOpen ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
+                    </div>
+                  </button>
+                  <AnimatePresence>
+                    {isOpen && (
+                      <motion.div
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: 'auto', opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.3, ease: "easeInOut" }}
+                        className="overflow-hidden"
+                      >
+                        <div className="px-6 pb-6 pt-0 text-muted-foreground leading-relaxed">
+                          {faq.a}
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </motion.div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* BLOG / RECURSOS */}
+      <section id="recursos" className="py-24 bg-muted/20">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="max-w-2xl">
+              <div className="flex items-center gap-2 text-foreground/60 mb-4">
+                <Plus size={20} />
+                <span className="text-sm font-medium">Blog</span>
+              </div>
+              <h2 className="text-4xl md:text-5xl font-bold leading-tight" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                Insights que moldam decisões financeiras mais inteligentes
+              </h2>
+            </motion.div>
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: 0.2 }}>
+              <a href="#" className="inline-flex items-center gap-2 bg-foreground text-background px-6 py-3 rounded-full text-sm font-medium hover:bg-foreground/90 transition-colors whitespace-nowrap">
+                Explorar todos os artigos
+                <ArrowUpRight size={18} />
+              </a>
+            </motion.div>
+          </div>
+
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={staggerContainer}
+            className="grid md:grid-cols-3 gap-8"
+          >
+            {[
+              {
+                category: "Sustentabilidade",
+                date: "30 de setembro de 2025 · Kerep Dipaido",
+                title: "O futuro do investimento ético e do impacto no mercado",
+                summary: "A explorar como as estratégias baseadas em valores moldam portfólios modernos e criam impacto real.",
+                image: "https://images.unsplash.com/photo-1499728603263-13726abce5fd?w=600&q=80"
+              },
+              {
+                category: "Negócios",
+                date: "27 de setembro de 2025 · Kerep Dipaido",
+                title: "Aproveitar a tecnologia para simplificar os sistemas financeiros",
+                summary: "Soluções digitais que simplificam os relatórios e elevam o desempenho organizacional.",
+                image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&q=80"
+              },
+              {
+                category: "Financeiro",
+                date: "15 de setembro de 2025 · Kerep Dipaido",
+                title: "Como construir liquidez sem sacrificar o crescimento",
+                summary: "Estruturas financeiras inteligentes para manter a agilidade empresarial em qualquer conjuntura.",
+                image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80"
+              }
+            ].map((article, idx) => (
+              <motion.div key={idx} variants={fadeUp} className="group cursor-pointer">
+                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden mb-6">
+                  <img src={article.image} alt={article.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <div className="absolute top-4 left-4">
+                    <span className="bg-white/90 backdrop-blur-sm text-foreground text-xs font-semibold px-3 py-1.5 rounded-full">
+                      {article.category}
+                    </span>
+                  </div>
+                </div>
+                <div>
+                  <div className="text-sm text-muted-foreground mb-3">{article.date}</div>
+                  <h3 className="text-2xl font-bold mb-3 leading-snug group-hover:text-foreground/80 transition-colors" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                    {article.title}
+                  </h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {article.summary}
+                  </p>
+                </div>
+              </motion.div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
+
+      {/* CTA FINAL */}
+      <section className="py-28 md:py-32" style={{ backgroundColor: '#E8E4FF' }}>
+        <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="flex flex-col items-center"
+          >
+            <div className="inline-flex items-center gap-2 bg-white text-foreground px-4 py-2 rounded-full text-sm font-medium mb-8">
+              <Plus size={16} />
+              <span>Entre em contacto</span>
+            </div>
+            
+            <h2 className="text-5xl md:text-6xl font-bold leading-tight mb-8 text-foreground" style={{ fontFamily: 'var(--app-font-serif)' }}>
+              Seja parceiro de especialistas que entendem a sua visão financeira
+            </h2>
+            
+            <p className="text-xl text-foreground/70 leading-relaxed mb-12 max-w-2xl">
+              Vamos discutir como as nossas soluções de consultoria podem ajudar a planear de forma mais inteligente, crescer mais forte e alcançar um sucesso duradouro.
+            </p>
+            
+            <div className="flex flex-wrap justify-center gap-4">
+              <a
+                href="#servicos"
+                className="px-8 py-4 rounded-full bg-white text-foreground font-medium border border-border hover:bg-white/80 transition-colors"
+              >
+                Os nossos serviços
+              </a>
+              <a
+                href="#contato"
+                className="px-8 py-4 rounded-full bg-foreground text-background font-medium hover:bg-foreground/90 transition-colors inline-flex items-center gap-2"
+              >
+                Contacte-nos
+                <ArrowUpRight size={18} />
+              </a>
             </div>
           </motion.div>
         </div>
