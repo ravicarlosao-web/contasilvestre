@@ -654,7 +654,7 @@ export default function LandingPage() {
             className="grid md:grid-cols-3 md:grid-rows-2 gap-6"
           >
             {/* Card 1 (col 1, spans 2 rows) */}
-            <motion.div variants={fadeUp} className="md:col-span-1 md:row-span-2 rounded-3xl p-8 md:p-10 flex flex-col items-start justify-between" style={{ backgroundColor: '#0D2B22' }}>
+            <motion.div variants={fadeUp} className="md:col-span-1 md:row-span-2 rounded-3xl p-8 md:p-10 flex flex-col items-start justify-between" style={{ backgroundColor: '#0E2A4A' }}>
               <div>
                 <div className="inline-flex items-center gap-2 bg-white text-foreground px-4 py-2 rounded-full text-sm font-medium mb-12">
                   <Plus size={16} />
@@ -674,7 +674,7 @@ export default function LandingPage() {
             </motion.div>
 
             {/* Card 2 (col 2, row 1) */}
-            <motion.div variants={fadeUp} className="md:col-start-2 md:row-start-1 rounded-3xl p-8" style={{ backgroundColor: '#F0EFEB' }}>
+            <motion.div variants={fadeUp} className="md:col-start-2 md:row-start-1 rounded-3xl p-8" style={{ backgroundColor: '#E4C9A0' }}>
               <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center mb-6">
                 <Target size={24} className="text-foreground" />
               </div>
@@ -687,31 +687,31 @@ export default function LandingPage() {
             </motion.div>
 
             {/* Card 3 (col 3, row 1) */}
-            <motion.div variants={fadeUp} className="md:col-start-3 md:row-start-1 rounded-3xl p-8 flex flex-col justify-between" style={{ backgroundColor: '#C4F17E' }}>
+            <motion.div variants={fadeUp} className="md:col-start-3 md:row-start-1 rounded-3xl p-8 flex flex-col justify-between" style={{ backgroundColor: '#C9925A' }}>
               <div>
-                <h4 className="text-2xl font-bold mb-4 text-foreground" style={{ fontFamily: 'var(--app-font-serif)' }}>
+                <h4 className="text-2xl font-bold mb-4 text-white" style={{ fontFamily: 'var(--app-font-serif)' }}>
                   Crescimento sustentável
                 </h4>
-                <p className="text-foreground/80 leading-relaxed mb-6">
+                <p className="text-white/80 leading-relaxed mb-6">
                   Concentramo-nos não apenas em resultados imediatos, mas também no valor e na resiliência a longo prazo.
                 </p>
               </div>
               {/* Bar chart inline SVG */}
               <div className="flex items-end gap-3 h-24 mt-auto">
                 <div className="flex flex-col items-center gap-2 flex-1">
-                  <span className="text-xs font-semibold text-foreground/70">55%</span>
-                  <div className="w-full bg-foreground/20 rounded-t-md" style={{ height: '55%' }}></div>
-                  <span className="text-[10px] text-foreground/50">2022</span>
+                  <span className="text-xs font-semibold text-white/70">55%</span>
+                  <div className="w-full bg-white/30 rounded-t-md" style={{ height: '55%' }}></div>
+                  <span className="text-[10px] text-white/50">2022</span>
                 </div>
                 <div className="flex flex-col items-center gap-2 flex-1">
-                  <span className="text-xs font-semibold text-foreground/70">72%</span>
-                  <div className="w-full bg-foreground/40 rounded-t-md" style={{ height: '72%' }}></div>
-                  <span className="text-[10px] text-foreground/50">2023</span>
+                  <span className="text-xs font-semibold text-white/70">72%</span>
+                  <div className="w-full bg-white/60 rounded-t-md" style={{ height: '72%' }}></div>
+                  <span className="text-[10px] text-white/50">2023</span>
                 </div>
                 <div className="flex flex-col items-center gap-2 flex-1">
-                  <span className="text-xs font-bold text-foreground">87%</span>
-                  <div className="w-full bg-foreground rounded-t-md" style={{ height: '87%' }}></div>
-                  <span className="text-[10px] text-foreground/70">2024</span>
+                  <span className="text-xs font-bold text-white">87%</span>
+                  <div className="w-full bg-white rounded-t-md" style={{ height: '87%' }}></div>
+                  <span className="text-[10px] text-white/70">2024</span>
                 </div>
               </div>
             </motion.div>
@@ -724,7 +724,7 @@ export default function LandingPage() {
             {/* Card 5 & 6 Stacked in col 3, row 2 */}
             <motion.div variants={staggerContainer} className="md:col-start-3 md:row-start-2 grid grid-rows-2 gap-6">
               {/* Card 5 (purple) */}
-              <motion.div variants={fadeUp} className="rounded-3xl p-6 flex flex-col justify-center" style={{ backgroundColor: '#E8E4FF' }}>
+              <motion.div variants={fadeUp} className="rounded-3xl p-6 flex flex-col justify-center" style={{ backgroundColor: '#FFFFFF', border: '1px solid #E4C9A0' }}>
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center">
                     <Trophy size={18} className="text-foreground" />
@@ -736,7 +736,7 @@ export default function LandingPage() {
                 </p>
               </motion.div>
               {/* Card 6 (yellow) */}
-              <motion.div variants={fadeUp} className="rounded-3xl p-6 flex flex-col justify-center" style={{ backgroundColor: '#FFF9E0' }}>
+              <motion.div variants={fadeUp} className="rounded-3xl p-6 flex flex-col justify-center" style={{ backgroundColor: '#E4C9A0' }}>
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center">
                     <Handshake size={18} className="text-foreground" />
@@ -803,7 +803,7 @@ export default function LandingPage() {
 
             {/* Card 2 */}
             <motion.div variants={fadeUp} className="break-inside-avoid bg-card rounded-2xl p-8 shadow-sm border border-border">
-              <div className="text-[#F59E0B] mb-6 text-xl tracking-widest">★★★★★</div>
+              <div className="text-[#C9925A] mb-6 text-xl tracking-widest">★★★★★</div>
               <p className="text-muted-foreground text-base leading-relaxed mb-8">
                 "A vossa experiência em planeamento financeiro deu-nos clareza e confiança na tomada de decisões empresariais importantes. Vimos melhorias notáveis tanto no crescimento como na estabilidade."
               </p>
@@ -836,7 +836,7 @@ export default function LandingPage() {
 
             {/* Card 4 */}
             <motion.div variants={fadeUp} className="break-inside-avoid bg-card rounded-2xl p-8 shadow-sm border border-border">
-              <div className="text-[#F59E0B] mb-6 text-xl tracking-widest">★★★★★</div>
+              <div className="text-[#C9925A] mb-6 text-xl tracking-widest">★★★★★</div>
               <p className="text-muted-foreground text-base leading-relaxed mb-8">
                 "Os vossos insights de planeamento financeiro transformaram completamente a abordagem da nossa empresa em relação ao orçamento e à previsão. A clareza e a confiança que adquirimos foram inestimáveis."
               </p>
@@ -1027,7 +1027,7 @@ export default function LandingPage() {
       </section>
 
       {/* CTA FINAL */}
-      <section className="py-28 md:py-32" style={{ backgroundColor: '#E8E4FF' }}>
+      <section className="py-28 md:py-32" style={{ backgroundColor: '#E4C9A0' }}>
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <motion.div
             initial="hidden"

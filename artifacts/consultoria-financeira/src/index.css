@@ -79,57 +79,57 @@
   --elevate-1: rgba(0, 0, 0, 0.03);
   --elevate-2: rgba(0, 0, 0, 0.08);
 
-  /* Brand colors for Consultoria Financeira */
-  --background: 45 25% 96%; /* #F5F4F0 - warm linen */
-  --foreground: 0 0% 4%; /* #0A0A0A - near black */
+  /* Brand colors for Conta Silvestre */
+  --background: 0 0% 100%; /* #FFFFFF - white */
+  --foreground: 212 68% 17%; /* #0E2A4A - dark navy */
   
-  --border: 45 15% 85%;
+  --border: 36 30% 88%;
   
-  --card: 45 25% 98%;
-  --card-foreground: 0 0% 4%;
-  --card-border: 45 15% 90%;
+  --card: 0 0% 100%;
+  --card-foreground: 212 68% 17%;
+  --card-border: 36 20% 90%;
   
-  --sidebar: 45 25% 96%;
-  --sidebar-foreground: 0 0% 4%;
-  --sidebar-border: 45 15% 85%;
-  --sidebar-primary: 80 70% 72%; /* lime accent */
-  --sidebar-primary-foreground: 0 0% 4%;
-  --sidebar-accent: 45 20% 92%;
-  --sidebar-accent-foreground: 0 0% 4%;
-  --sidebar-ring: 80 70% 72%;
+  --sidebar: 0 0% 100%;
+  --sidebar-foreground: 212 68% 17%;
+  --sidebar-border: 36 30% 88%;
+  --sidebar-primary: 30 51% 57%; /* caramel accent #C9925A */
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 36 30% 94%;
+  --sidebar-accent-foreground: 212 68% 17%;
+  --sidebar-ring: 30 51% 57%;
   
-  --popover: 45 25% 98%;
-  --popover-foreground: 0 0% 4%;
-  --popover-border: 45 15% 88%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 212 68% 17%;
+  --popover-border: 36 20% 88%;
   
-  --primary: 0 0% 4%; /* black for primary buttons */
-  --primary-foreground: 45 25% 96%; /* warm white text */
+  --primary: 212 68% 17%; /* #0E2A4A - dark navy */
+  --primary-foreground: 0 0% 100%; /* white */
   
-  --secondary: 254 70% 92%; /* lavender #E8E4FF */
-  --secondary-foreground: 0 0% 4%;
+  --secondary: 36 56% 76%; /* #E4C9A0 - beige/gold */
+  --secondary-foreground: 212 68% 17%; /* navy */
   
-  --muted: 45 20% 92%;
-  --muted-foreground: 0 0% 45%;
+  --muted: 36 30% 94%;
+  --muted-foreground: 0 0% 40%;
   
-  --accent: 80 70% 72%; /* #C4F17E - lime/pistachio green */
-  --accent-foreground: 0 0% 4%;
+  --accent: 30 51% 57%; /* #C9925A - caramel/golden */
+  --accent-foreground: 0 0% 100%;
   
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 98%;
   
-  --input: 45 15% 85%;
-  --ring: 80 70% 72%;
+  --input: 36 30% 88%;
+  --ring: 30 51% 57%;
   
-  --chart-1: 80 70% 72%;
-  --chart-2: 254 70% 85%;
-  --chart-3: 160 40% 50%;
-  --chart-4: 45 80% 60%;
+  --chart-1: 30 51% 57%;
+  --chart-2: 36 56% 76%;
+  --chart-3: 212 68% 17%;
+  --chart-4: 36 40% 65%;
   --chart-5: 0 0% 20%;
 
   /* Custom variables for dark section */
-  --dark-section-bg: 160 55% 11%; /* #0D2B22 - dark teal/forest */
-  --dark-section-text: 45 25% 96%;
-  --dark-section-muted: 160 20% 60%;
+  --dark-section-bg: 212 68% 17%; /* #0E2A4A - dark navy */
+  --dark-section-text: 0 0% 100%;
+  --dark-section-muted: 212 30% 65%;
 
   --app-font-sans: 'Inter', sans-serif;
   --app-font-serif: 'Playfair Display', serif;
